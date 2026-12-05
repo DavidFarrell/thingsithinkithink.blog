@@ -1,7 +1,9 @@
 ---
 title: "How I Got Hacked by Instinct"
 date: 2026-11-09T09:00:00Z
-slug: /11-09-trying-out-personal-agents/
+slug: /11-09-how-i-got-hacked-by-instinct/
+aliases:
+  - /posts/2026/11-09-trying-out-personal-agents/
 description: "I tried two personal agents, and each one of them broke my trust."
 image: images/2026/11-09-personal-agents/hero-logo-collage.jpg
 og_image: images/2026/11-09-personal-agents/og-instinct-message.jpg

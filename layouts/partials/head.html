@@ -13,6 +13,7 @@
   {{- $ogTitle = .Title -}}
   {{- with .Params.description }}{{ $ogDesc = . }}{{ end -}}
 {{- end }}
+<link rel="canonical" href="{{ .Permalink }}">
 <meta property="og:title" content="{{ $ogTitle }}">
 <meta property="og:description" content="{{ $ogDesc }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
